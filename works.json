@@ -1,0 +1,73 @@
+{
+  "profile": {
+    "name": "pronzcw 的数字工坊",
+    "handle": "@pronzcw",
+    "monogram": "PW",
+    "bio": "先做出来，再慢慢生长。收纳我的游戏插件、互动网页、小说、视频与 AI 创造实验。",
+    "socials": [
+      {
+        "label": "GitHub",
+        "handle": "pronzcw",
+        "url": "https://github.com/pronzcw"
+      }
+    ]
+  },
+  "categories": [
+    "互动网页",
+    "游戏与插件",
+    "小说与文字",
+    "视频与演示",
+    "AI 实验"
+  ],
+  "works": [
+    {
+      "id": "colossal-cave-1977",
+      "title": "巨洞冒险 · Colossal Cave 1977",
+      "category": "互动网页",
+      "status": "已上线",
+      "live": true,
+      "year": "2026",
+      "description": "1977 年经典文字冒险《巨洞冒险》（350 分完整版）中英双语复古 CRT 与电传打字机网页复刻，打开浏览器即可直接游玩。",
+      "tags": [
+        "JavaScript",
+        "复古终端",
+        "中英双语",
+        "互动小说"
+      ],
+      "links": [
+        {
+          "label": "在线试玩",
+          "url": "https://pronzcw.github.io/colossal-cave-1977/",
+          "primary": true
+        },
+        {
+          "label": "GitHub 源码",
+          "url": "https://github.com/pronzcw/colossal-cave-1977",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "id": "handynotes-skyborne",
+      "title": "HandyNotes_Skyborne",
+      "category": "游戏与插件",
+      "status": "已发布",
+      "live": true,
+      "year": "2026",
+      "description": "魔兽世界 WoW Forever (1.60.1) 世界地图与小地图静态标记插件，完整标注联盟天穹地脉与部落元素汇聚点位。",
+      "tags": [
+        "Lua",
+        "魔兽插件",
+        "HandyNotes",
+        "WoW Forever"
+      ],
+      "links": [
+        {
+          "label": "GitHub 源码",
+          "url": "https://github.com/pronzcw/HandyNotes_Skyborne",
+          "primary": true
+        }
+      ]
+    }
+  ]
+}
